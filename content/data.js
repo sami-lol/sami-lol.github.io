@@ -125,7 +125,7 @@ window.SITE = {
   ],
 
   // Set to true only after the repository is public, otherwise the link shows a 404 page to visitors.
-  repoPublic: false,
+  repoPublic: true,
   repoUrl: "https://github.com/sami-lol/chatgpt-tam-academic-stress-thesis",
 
   leadership: {

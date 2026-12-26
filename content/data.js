@@ -14,6 +14,7 @@ window.SITE = {
       "I study why students adopt AI tools like ChatGPT, using PLS-SEM and explainable machine learning side by side.",
     location: "Chandpur, Bangladesh",
     email: "mehedi.sami.bd@gmail.com",
+    phone: "+8801643694884",
     linkedin: "https://www.linkedin.com/in/sami1582",
     github: "https://github.com/sami-lol",
     // Put your CV PDF in assets/docs/ and set this, for example "assets/docs/Mehedi_Islam_Miazi_Sami_CV.pdf".

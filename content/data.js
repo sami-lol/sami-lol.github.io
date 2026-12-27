@@ -15,7 +15,7 @@ window.SITE = {
     location: "Chandpur, Bangladesh",
     email: "Mehedi.islam.sami.bd@gmail.com",
     phone: "+8801643694884",
-    linkedin: "https://www.linkedin.com/in/sami1582",
+    linkedin: "https://www.linkedin.com/in/mehedi-islam-sami/",
     github: "https://github.com/sami-lol",
     // Put your CV PDF in assets/docs/ and set this, for example "assets/docs/Mehedi_Islam_Miazi_Sami_CV.pdf".
     cv: "assets/docs/Mehedi_Islam_Miazi_Sami_CV.pdf",

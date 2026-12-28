@@ -152,7 +152,7 @@
     var p = S.profile, h = "";
     if (p.email) h += '<a href="mailto:' + p.email + '">' + esc(p.email) + "</a>";
     if (p.phone) h += '<a href="tel:' + p.phone + '">Phone: ' + esc(p.phone) + "</a>";
-    if (p.linkedin) h += '<a href="' + p.linkedin + '" target="_blank" rel="noopener">LinkedIn: in/sami1582</a>';
+    if (p.linkedin) h += '<a href="' + p.linkedin + '" target="_blank" rel="noopener">LinkedIn: in/mehedi-islam-sami</a>';
     if (p.github) h += '<a href="' + p.github + '" target="_blank" rel="noopener">GitHub: @sami-lol</a>';
     if (S.repoPublic) h += '<a href="' + S.repoUrl + '" target="_blank" rel="noopener">Thesis code</a>';
     if (p.cv) h += '<a href="' + p.cv + '" target="_blank" rel="noopener">Curriculum Vitae: View / Download PDF</a>';

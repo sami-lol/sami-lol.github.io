@@ -7,12 +7,12 @@
 */
 window.SITE = {
   profile: {
-    name: "Mehedi Islam Miazi Sami",
+    name: "Mehedi Islam Sami",
     short: "Mehedi Sami",
     role: "Computer Science and Engineering graduate",
     tagline:
       "I study why students adopt AI tools like ChatGPT, using PLS-SEM and explainable machine learning side by side.",
-    location: "Chandpur, Bangladesh",
+    location: "Dhaka, Bangladesh",
     email: "Mehedi.islam.sami.bd@gmail.com",
     phone: "+8801643694884",
     linkedin: "https://www.linkedin.com/in/mehedi-islam-sami/",
@@ -28,10 +28,10 @@ window.SITE = {
     paragraphs: [
       "I'm a Computer Science & Engineering graduate of Daffodil International University (CGPA 3.42), passionate about problem-solving and innovation. I thrive both in collaborative environments and independent projects.",
       "As team leader of my Final Year Design Project, I designed a 28-item survey, collected and analyzed 553 responses, and built a hybrid analysis combining PLS-SEM (SmartPLS 4) with a full Python machine learning pipeline: regression, ANN, DNN with SHAP explainability, and classification.",
-      "My ultimate aspiration is to excel as a teacher, a dedicated researcher, and a web developer, contributing to academia and groundbreaking advancements. I'm currently seeking AI/ML, Deep Learning, Data Science, Computer Vision and R&D internships, remote preferred.",
+      "My goal is to grow as an AI/ML researcher and engineer, building explainable models that contribute to academia and real-world problems. I am currently seeking remote work, AI/ML, Deep Learning and Data Science internships, and junior ML or data roles.",
     ],
     meta: [
-      ["BASED IN", "Chandpur, Bangladesh"],
+      ["BASED IN", "Dhaka, Bangladesh"],
       ["EDUCATION", "B.Sc. in CSE"],
       ["RESEARCH", "ML · PLS-SEM · XAI"],
       ["FOCUS", "AI/ML Internships"],
@@ -86,7 +86,7 @@ window.SITE = {
       summary:
         "553 survey responses, six constructs and eight hypotheses, tested with SmartPLS 4 and cross-checked with regression, neural networks, SHAP and classification models in Python.",
       people: [
-        "Mehedi Islam Miazi Sami (team leader)",
+        "Mehedi Islam Sami (team leader)",
         "Mohammad Abiduzzaman Khan Mugdho",
         "Supervisor: Muhammed Masum Bakaul",
         "Co-supervisor: Dr. Sheak Rashed Haider Noori",
@@ -105,7 +105,7 @@ window.SITE = {
       summary:
         "The thesis work rewritten as a journal paper by the same four authors.",
       people: [
-        "Mehedi Islam Miazi Sami",
+        "Mehedi Islam Sami",
         "Mohammad Abiduzzaman Khan Mugdho",
         "Muhammed Masum Bakaul",
         "Sheak Rashed Haider Noori",
